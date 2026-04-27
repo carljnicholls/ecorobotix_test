@@ -1,0 +1,30 @@
+info:
+  name: add location for user
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/location
+  headers:
+    - name: token
+      value: dsds
+    - name: h-custom
+      value: fdf
+  body:
+    type: json
+    data: |-
+      {
+          "user_id": "019dcb15-7117-782a-b127-02f978a3f0b5",
+          "location_name": "testy",
+        
+          "latitude": 45.6,
+          "longitude": 6.4
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

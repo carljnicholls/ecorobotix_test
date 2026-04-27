@@ -1,0 +1,24 @@
+info:
+  name: get user
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: http://localhost:8080/api/v1/user?email=carljnicholls@gmail.com
+  headers:
+    - name: token
+      value: dsds
+    - name: h-custom
+      value: fdf
+  params:
+    - name: email
+      value: carljnicholls@gmail.com
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

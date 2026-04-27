@@ -1,0 +1,26 @@
+info:
+  name: add default to location for user
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/v1/user-location/019dce64-4e8b-73a4-8fb5-43a300f66228
+  headers:
+    - name: token
+      value: dsds
+    - name: h-custom
+      value: fdf
+  body:
+    type: json
+    data: |-
+      {
+          "user_id": "019dcb15-7117-782a-b127-02f978a3f0b5"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

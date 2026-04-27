@@ -1,0 +1,25 @@
+info:
+  name: Untitled
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/auth/login
+  headers:
+    - name: h-custom
+      value: ""
+  body:
+    type: json
+    data: |
+      {
+          "email": "carljnicholls@gmail.com",
+          "password": "password"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
