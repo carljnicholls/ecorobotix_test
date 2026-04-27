@@ -1,0 +1,10 @@
+{
+    "scripts": {
+        "migrate": "node-pg-migrate -m ./migrations"
+    },
+    "dependencies": {
+        "node-pg-migrate": "^8.0.4",
+        "pg": "^8.20.0", 
+        "typescript": "6.0.3"
+    }
+}
